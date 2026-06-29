@@ -289,6 +289,48 @@ HTML = """<!doctype html>
       color: var(--accent);
     }
 
+    .tab.type-user,
+    .badge.type-user {
+      background: #eaf4ff;
+      border-color: #bdd8f2;
+      color: #0b4f8f;
+    }
+
+    .tab.type-leader,
+    .badge.type-leader {
+      background: #fff6d9;
+      border-color: #ead081;
+      color: #765200;
+    }
+
+    .tab.type-it,
+    .badge.type-it {
+      background: #fff0ed;
+      border-color: #f1b7ad;
+      color: #a43425;
+    }
+
+    .tab.type-all.active {
+      background: #f2f5f9;
+      border-color: #c7d1de;
+      color: var(--primary-dark);
+    }
+
+    .tab.type-user.active {
+      border-color: #75acd9;
+      box-shadow: 0 0 0 3px rgba(11, 90, 167, .11);
+    }
+
+    .tab.type-leader.active {
+      border-color: #d8ae2f;
+      box-shadow: 0 0 0 3px rgba(216, 174, 47, .14);
+    }
+
+    .tab.type-it.active {
+      border-color: #dc7b6e;
+      box-shadow: 0 0 0 3px rgba(164, 52, 37, .11);
+    }
+
     .recommendations {
       display: none;
       position: absolute;
@@ -458,6 +500,7 @@ HTML = """<!doctype html>
       min-height: 26px;
       display: inline-flex;
       align-items: center;
+      border: 1px solid transparent;
       border-radius: 999px;
       padding: 0 9px;
       background: #eef4fb;
@@ -564,21 +607,21 @@ HTML = """<!doctype html>
         videos: [
           {
             title: "Tổng quan hệ thống Quản lý nhân sự",
-            type: "Tổng quan",
+            type: "Người dùng",
             duration: "04:20",
             note: "Giới thiệu màn hình chính, danh mục hồ sơ và các khu vực thường dùng.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
           },
           {
             title: "Đăng nhập và cập nhật thông tin tài khoản",
-            type: "Đăng nhập",
+            type: "Lãnh đạo",
             duration: "03:10",
             note: "Hướng dẫn đăng nhập, đổi mật khẩu và kiểm tra thông tin người dùng.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
           },
           {
             title: "Thêm mới và cập nhật hồ sơ cán bộ",
-            type: "Nghiệp vụ",
+            type: "IT chuyên trách",
             duration: "08:45",
             note: "Tạo hồ sơ, nhập thông tin bắt buộc, chỉnh sửa và lưu dữ liệu.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
@@ -592,21 +635,21 @@ HTML = """<!doctype html>
         videos: [
           {
             title: "Tổng quan hệ thống Quản lý công việc",
-            type: "Tổng quan",
+            type: "Người dùng",
             duration: "04:05",
             note: "Giới thiệu bảng điều khiển, danh sách việc và trạng thái xử lý.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
           },
           {
             title: "Tạo mới và giao việc",
-            type: "Nghiệp vụ",
+            type: "IT chuyên trách",
             duration: "07:30",
             note: "Tạo đầu việc, chọn người xử lý, đặt hạn hoàn thành và gửi giao việc.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
           },
           {
             title: "Theo dõi tiến độ công việc",
-            type: "Báo cáo",
+            type: "Lãnh đạo",
             duration: "05:15",
             note: "Lọc công việc theo trạng thái, hạn xử lý và xuất danh sách tổng hợp.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
@@ -620,21 +663,21 @@ HTML = """<!doctype html>
         videos: [
           {
             title: "Tổng quan Nền tảng án công ích",
-            type: "Tổng quan",
+            type: "Người dùng",
             duration: "04:40",
             note: "Giới thiệu các phân hệ chính và cách tra cứu thông tin.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
           },
           {
             title: "Nhập và cập nhật hồ sơ án",
-            type: "Nghiệp vụ",
+            type: "IT chuyên trách",
             duration: "09:20",
             note: "Hướng dẫn nhập hồ sơ, kiểm tra dữ liệu và lưu thông tin.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
           },
           {
             title: "Tra cứu và tổng hợp dữ liệu",
-            type: "Báo cáo",
+            type: "Lãnh đạo",
             duration: "05:50",
             note: "Lọc dữ liệu theo điều kiện và xem kết quả tổng hợp.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
@@ -648,21 +691,21 @@ HTML = """<!doctype html>
         videos: [
           {
             title: "Tổng quan hệ thống Họp không giấy",
-            type: "Tổng quan",
+            type: "Người dùng",
             duration: "03:55",
             note: "Giới thiệu lịch họp, phòng họp, tài liệu và thông báo.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
           },
           {
             title: "Tạo lịch họp và gửi tài liệu",
-            type: "Nghiệp vụ",
+            type: "IT chuyên trách",
             duration: "07:05",
             note: "Tạo cuộc họp, thêm thành phần tham dự và đính kèm tài liệu.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
           },
           {
             title: "Tham gia họp và xem tài liệu",
-            type: "Nghiệp vụ",
+            type: "IT chuyên trách",
             duration: "06:10",
             note: "Mở cuộc họp, xem tài liệu, ghi chú và theo dõi kết luận.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
@@ -676,21 +719,21 @@ HTML = """<!doctype html>
         videos: [
           {
             title: "Tổng quan LuyệnAI",
-            type: "Tổng quan",
+            type: "Người dùng",
             duration: "04:00",
             note: "Giới thiệu giao diện, nhóm chức năng và phạm vi hỗ trợ.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
           },
           {
             title: "Đăng nhập và bắt đầu phiên luyện tập",
-            type: "Đăng nhập",
+            type: "Lãnh đạo",
             duration: "03:25",
             note: "Hướng dẫn truy cập, chọn nội dung luyện tập và bắt đầu sử dụng.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
           },
           {
             title: "Hỏi đáp tài liệu và xem kết quả",
-            type: "Nghiệp vụ",
+            type: "IT chuyên trách",
             duration: "08:30",
             note: "Cách đặt câu hỏi, đọc phản hồi và lưu lại nội dung quan trọng.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
@@ -704,21 +747,21 @@ HTML = """<!doctype html>
         videos: [
           {
             title: "Tổng quan môi trường tập huấn",
-            type: "Tập huấn",
+            type: "Người dùng",
             duration: "04:15",
             note: "Giới thiệu dữ liệu mẫu, tài khoản tập huấn và phạm vi thao tác.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
           },
           {
             title: "Bài thực hành tạo và giao việc",
-            type: "Tập huấn",
+            type: "IT chuyên trách",
             duration: "10:00",
             note: "Thực hành theo tình huống mẫu từ tạo việc đến cập nhật tiến độ.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
           },
           {
             title: "Bài thực hành tổng hợp báo cáo",
-            type: "Tập huấn",
+            type: "Lãnh đạo",
             duration: "06:45",
             note: "Thực hành lọc danh sách công việc và xem kết quả tổng hợp.",
             url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
@@ -727,7 +770,7 @@ HTML = """<!doctype html>
       }
     ];
 
-    const allTypes = ["Tất cả", "Tổng quan", "Đăng nhập", "Nghiệp vụ", "Báo cáo", "Tập huấn"];
+    const allTypes = ["Tất cả", "Người dùng", "Lãnh đạo", "IT chuyên trách"];
     const systemList = document.querySelector("#systemList");
     const typeTabs = document.querySelector("#typeTabs");
     const videoGrid = document.querySelector("#videoGrid");
@@ -741,6 +784,15 @@ HTML = """<!doctype html>
 
     let selectedSystem = systems[0].id;
     let selectedType = "Tất cả";
+
+    function typeClass(type) {
+      return {
+        "Tất cả": "type-all",
+        "Người dùng": "type-user",
+        "Lãnh đạo": "type-leader",
+        "IT chuyên trách": "type-it"
+      }[type] || "";
+    }
 
     function renderSystems() {
       systemList.innerHTML = systems.map((system) => `
@@ -765,7 +817,7 @@ HTML = """<!doctype html>
     function renderTypes(system) {
       const available = allTypes.filter((type) => type === "Tất cả" || system.videos.some((video) => video.type === type));
       typeTabs.innerHTML = available.map((type) => `
-        <button class="tab ${type === selectedType ? "active" : ""}" data-type="${type}" type="button">${type}</button>
+        <button class="tab ${typeClass(type)} ${type === selectedType ? "active" : ""}" data-type="${type}" type="button">${type}</button>
       `).join("");
 
       document.querySelectorAll(".tab").forEach((button) => {
@@ -792,7 +844,7 @@ HTML = """<!doctype html>
             <h3>${video.title}</h3>
             <p>${video.note}</p>
             <div class="video-meta">
-              <span class="badge">${video.type}</span>
+              <span class="badge ${typeClass(video.type)}">${video.type}</span>
               <span>${video.duration}</span>
             </div>
           </div>
